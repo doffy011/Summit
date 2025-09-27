@@ -22,7 +22,7 @@ canvas {display: block; position: absolute; /* touch-action: none;*/ top: 0;left
 span.personName { font-size: 20px; }
 .inviters { font-size: 24px; padding: 20px 0; line-height: 30px; }
 .wrap-box { padding: 20px 0 20px 0; } 
-.invitation {font-weight: 400; font-size: 16px; letter-spacing: 1px; line-height: 30px;}
+.invitation {font-weight: 400; font-size: 16px; letter-spacing: 1px; line-height: 30px; width: 220px;  margin-left: 40px}
 .label-box, .label-box:hover, .label-box:visited {  color: rgb(4, 36, 47); font-size: 16px; font-weight: 700; border-radius: 10px; padding: 5px 10px; letter-spacing: 1px; }
 sup { text-transform: lowercase; font-size: 12px; top: -5px; position: relative; }
 .timeline:before { content: ''; height: 100%; width: 2px; background-color: #FBDE79; display: block; position: absolute; left: 50%; }
@@ -60,4 +60,5 @@ button.nextBtn img { margin-left: 5px; }
 @-webkit-keyframes fadein { from {bottom: 0; opacity: 0;} to {bottom: 30px; opacity: 1;} } 
 @keyframes fadein { from {bottom: 0; opacity: 0;} to {bottom: 30px; opacity: 1;} } 
 @-webkit-keyframes fadeout { from {bottom: 30px; opacity: 1;} to {bottom: 0; opacity: 0;} } 
+
 @keyframes fadeout { from {bottom: 30px; opacity: 1;} to {bottom: 0; opacity: 0;} }
